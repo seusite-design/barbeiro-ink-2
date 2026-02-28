@@ -1,2 +1,2 @@
-# barbeiro-ink-2
-Site criado pelo Teixugo Escavador
+# Barbeiro Ink 2
+Site: https://OWNER.github.io/REPO
